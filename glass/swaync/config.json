@@ -2,7 +2,8 @@
   "positionX": "right",
   "positionY": "top",
   "control-center-margin-top": 10,
-  "control-center-margin-right": 10,
+  "control-center-margin-right": 20,
+  "control-center-margin-bottom": 20,
   "fit-to-screen": false,
   "control-center-height": -1,
   "control-center-width": 500

@@ -56,3 +56,11 @@ output_path = '~/.config/tidal-hifi/themes/transparent.css'
 [templates.zen]
 input_path = '~/.config/zen/w51nkarg.Default (release)/chrome/matugen.css'
 output_path = '~/.config/zen/w51nkarg.Default (release)/chrome/userChrome.css'
+
+
+
+
+[templates.btop]
+input_path = "~/.config/matugen/templates/btop.theme"
+output_path = "~/.config/btop/themes/matugen.theme"
+post_hook = "pkill -USR2 -x btop"

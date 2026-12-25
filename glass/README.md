@@ -6,7 +6,8 @@ See-through black with blur, colored by the wallpaper.
 |---|---|
 | Background | black at 0.6, the blur comes from Hyprland |
 | Corners | 15 px |
-| Active window border | matugen `on_surface` |
+| Active window border | matugen `primary` |
+| Gaps | 20 px to the edge of the screen, 10 px at the top, the same for Waybar and swaync |
 | Other borders | matugen `secondary_container`, 2 px |
 | Text | matugen `on_surface` |
 | Accent (selection, buttons) | matugen `primary` |
@@ -35,6 +36,6 @@ the [Arch-Linux-Vault](https://github.com/viggo0paal21/Arch-Linux-Vault).
 They need Vencord (Discord), Millennium with the theme `transparent-steam` and the plugin
 `steam-linux-transparency` (Steam), tidal-hifi, and the mod "Transparent Zen" (Zen).
 
-Run them in this order. Then turn on the four app blocks at the end of `~/.config/matugen/config.toml`
+Run them in this order. Then turn on the four app blocks in `~/.config/matugen/config.toml`
 (delete the `#`) and set a wallpaper. Run `apps-matugen.sh` again after a Steam update.
 Both have `undo`; before `apps-matugen.sh undo`, delete the four blocks.

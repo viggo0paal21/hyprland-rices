@@ -12,8 +12,8 @@ hl.config({
             inactive_border = INACTIVE_BORDER,
         },
 
-        gaps_in  = 15,
-        gaps_out = { top = 10, right = 30, bottom = 30, left = 30 },
+        gaps_in  = 10,
+        gaps_out = { top = 10, right = 20, bottom = 20, left = 20 },
 
         border_size = 2,
     },

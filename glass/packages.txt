@@ -1,7 +1,7 @@
 # desktop
 hyprland waybar rofi swaync kitty awww waypaper matugen
 # terminal
-zsh starship fastfetch fresh-editor-bin
+zsh starship fastfetch fresh-editor-bin btop
 # fonts
 fontconfig inter-font ttf-jetbrains-mono-nerd ttf-twemoji
 # GTK and Qt

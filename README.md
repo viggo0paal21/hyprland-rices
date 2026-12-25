@@ -4,7 +4,7 @@ My Hyprland rices for Arch Linux, one folder per rice.
 
 | Rice | Look |
 |---|---|
-| [`glass`](glass/) | **The one I use.** See-through black (0.6) with blur, 15 px corners, white active border. Text, greys, borders and the accent come from the wallpaper (matugen) |
+| [`glass`](glass/) | **The one I use.** See-through black (0.6) with blur, 15 px corners. Text, greys, borders and the accent come from the wallpaper (matugen) |
 | [`catppuccin`](catppuccin/) | Catppuccin Mocha with Lavender, solid windows. Super + T switches to Tokyo Night, Dracula, Everforest, Moonfly or Plattenbau |
 
 These are only the looks. What stays the same in every rice (keybinds and autostart in `misc.lua`,
