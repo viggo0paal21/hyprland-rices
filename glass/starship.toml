@@ -19,8 +19,14 @@ Arch = "\uf303"
 
 [directory]
 style = "fg:icons"
-read_only = " \uf023"
+read_only = ""
 read_only_style = "fg:icons"
-home_symbol = "\uf015 ~"
+home_symbol = "\uf015 "
 truncation_length = 3
 format = "[$path]($style)[$read_only]($read_only_style)"
+substitutions = [
+    { from = "^/$", to = "\U000f02ca", regex = true },
+    { from = "Downloads", to = "\uf019 Downloads" },
+    { from = ".config", to = "\U000f0493 .config" },
+    { from = "Pictures", to = "\U000f02e9 Pictures" },
+]
