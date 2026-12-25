@@ -1,0 +1,22 @@
+/* Tokyo Night - colours for rofi (rofi names may not contain "_", so "-" is used) */
+* {
+    bg:          #1a1b26;
+    bg-alt:      #16161e;
+    bg-deep:     #0c0e14;
+    surface:     #292e42;
+    surface-hi:  #3b4261;
+    surface-max: #545c7e;
+    muted:       #565f89;
+    fg-dim:      #a9b1d6;
+    fg:          #c0caf5;
+    accent:      #7aa2f7;
+    accent-dark: #394b70;
+    red:         #f7768e;
+    orange:      #ff9e64;
+    yellow:      #e0af68;
+    green:       #9ece6a;
+    cyan:        #7dcfff;
+    blue:        #7aa2f7;
+    purple:      #bb9af7;
+    pink:        #ff007c;
+}

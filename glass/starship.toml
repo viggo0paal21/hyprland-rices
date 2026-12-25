@@ -1,0 +1,26 @@
+# Starship prompt: two lines with frame lines, no pill
+palette = "rice"
+
+format = """
+[╭─ ](fg:line)$os$directory
+[╰─ ](fg:line)"""
+
+# all colors in one place
+[palettes.rice]
+line  = "249"   # frame lines
+icons = "white"   # Arch logo, home icon and path
+
+[os]
+disabled = false
+format = "[$symbol ](fg:icons)"
+
+[os.symbols]
+Arch = "\uf303"
+
+[directory]
+style = "fg:icons"
+read_only = " \uf023"
+read_only_style = "fg:icons"
+home_symbol = "\uf015 ~"
+truncation_length = 3
+format = "[$path]($style)[$read_only]($read_only_style)"

@@ -1,0 +1,6 @@
+# org.gnome.desktop.interface
+gtk-theme     adw-gtk3-dark
+color-scheme  prefer-dark
+cursor-theme  breeze_cursors
+cursor-size   24
+font-name     sans-serif 11

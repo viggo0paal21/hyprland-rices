@@ -1,0 +1,17 @@
+{
+  "version": 4,
+  "theme": "rice.json",
+  
+    "editor": {
+    "cursor_jump_animation": false
+  },
+
+  "languages": {
+    "lua": {
+      "indent": {
+        "increase_indent_pattern": "([{(\\[]|\\b(then|do|else|repeat)|\\bfunction\\b.*\\))\\s*$",
+        "decrease_indent_pattern": "^\\s*([})\\]]|(end|else|elseif|until)\\b)"
+      }
+    }
+  }
+}

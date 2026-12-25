@@ -1,0 +1,22 @@
+/* Catppuccin Mocha - the same colours as CSS variables (GTK 4 / libadwaita) */
+:root {
+  --bg:          #1e1e2e;
+  --bg_alt:      #181825;
+  --bg_deep:     #11111b;
+  --surface:     #313244;
+  --surface_hi:  #45475a;
+  --surface_max: #585b70;
+  --muted:       #6c7086;
+  --fg_dim:      #a6adc8;
+  --fg:          #cdd6f4;
+  --accent:      #b4befe;
+  --accent_dark: #4a5084;
+  --red:         #f38ba8;
+  --orange:      #fab387;
+  --yellow:      #f9e2af;
+  --green:       #a6e3a1;
+  --cyan:        #94e2d5;
+  --blue:        #89b4fa;
+  --purple:      #cba6f7;
+  --pink:        #f5c2e7;
+}

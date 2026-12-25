@@ -1,0 +1,22 @@
+/* Moonfly - the same colours as CSS variables (GTK 4 / libadwaita) */
+:root {
+  --bg:          #080808;
+  --bg_alt:      #121212;
+  --bg_deep:     #080808;
+  --surface:     #2e2e2e;
+  --surface_hi:  #3a3a3a;
+  --surface_max: #4e4e4e;
+  --muted:       #808080;
+  --fg_dim:      #b2b2b2;
+  --fg:          #c6c6c6;
+  --accent:      #cf87e8;
+  --accent_dark: #4e3456;
+  --red:         #ff5d5d;
+  --orange:      #de935f;
+  --yellow:      #e3c78a;
+  --green:       #8cc85f;
+  --cyan:        #79dac8;
+  --blue:        #80a0ff;
+  --purple:      #ae81ff;
+  --pink:        #ff5189;
+}

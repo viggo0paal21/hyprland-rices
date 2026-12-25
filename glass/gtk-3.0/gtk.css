@@ -1,0 +1,73 @@
+@import url("colors.css");
+
+@define-color window_bg_color rgba(0, 0, 0, 0.6);
+@define-color view_bg_color transparent;
+@define-color headerbar_bg_color rgba(0, 0, 0, 0.6);
+@define-color popover_bg_color rgba(0, 0, 0, 0.6);
+@define-color sidebar_bg_color transparent;
+@define-color sidebar_backdrop_color transparent;
+
+/*matugen text*/
+@define-color window_fg_color @wp_text;
+@define-color view_fg_color @wp_text;
+@define-color headerbar_fg_color @wp_text;
+@define-color sidebar_fg_color @wp_text;
+@define-color card_fg_color @wp_text;
+@define-color dialog_fg_color @wp_text;
+@define-color popover_fg_color @wp_text;
+
+/*matugen accent*/
+@define-color accent_bg_color @wp_accent;
+@define-color accent_color @wp_accent;
+@define-color accent_fg_color #000000;
+button.suggested-action { color: @accent_fg_color; }
+
+/* the theme paints the title bar twice, this removes one layer */
+headerbar, .titlebar { background-image: none; }
+
+/* these all paint the window color again, so they would be too dark */
+notebook > header,
+menubar,
+.menubar,
+toolbar,
+.toolbar,
+.primary-toolbar,
+.inline-toolbar,
+.location-bar,
+searchbar > revealer > box,
+paned > separator.wide,
+tabbar .box {
+    background-color: transparent;
+}
+
+/* menus and tooltips */
+menu,
+.menu,
+.context-menu,
+popover.background,
+tooltip.background {
+    border: 2px solid @wp_border;
+    box-shadow: none;
+}
+
+tooltip.background { background-color: rgba(0, 0, 0, 0.6); }
+tooltip * { color: @wp_text; }
+
+/* the window around a menu paints too, so it would be too dark */
+window.popup { background-color: transparent; }
+/* Hyprland can't blur GTK 3 popovers, so they are almost solid */
+popover.background { background-color: rgba(0, 0, 0, 1.0); }
+
+/* the theme draws a thin line around menus with a shadow */
+.popup decoration { box-shadow: none; }
+
+
+/* Zen runs on X11, there GTK draws its own frame around the window */
+.solid-csd decoration,
+.solid-csd decoration:backdrop {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+}

@@ -1,0 +1,99 @@
+{
+    "layer": "top",
+    "position": "top",
+
+    "height": 35,
+    "spacing": 4,
+    "margin-top": 10,
+    "margin-left": 30,
+    "margin-right": 30,
+    "margin-bottom": 0,
+
+    "modules-left": [
+        "custom/logo",
+        "hyprland/workspaces",
+        "hyprland/window",
+    ],
+
+    "modules-center": [
+        "clock",
+    ],
+
+    "modules-right": [
+        "tray",
+        "memory",
+        "cpu",
+        "group/volume",
+        "network",
+        "bluetooth"
+    ],
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "on-click": "activate",
+        "format-icons": {
+            "active": "●",
+            "default": "●",
+            "empty": "●"
+        }
+    },
+    
+    "hyprland/window": {
+        "max-length": 50
+    },
+
+    "pulseaudio": {
+        "format": "\uf028 {volume}%",
+    },
+    
+    "group/volume": {
+        "orientation": "horizontal",
+        "drawer": {
+            "transition-duration": 300,
+            "transition-left-to-right": false
+        },
+        "modules": ["pulseaudio", "pulseaudio/slider"]
+    },
+
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 100,
+        "orientation": "horizontal"
+    },
+
+    "memory": {
+        "format": "\uefc5 {}%"
+    },
+
+    "tray": {
+        "spacing": 10
+    },
+
+    "cpu": {
+        "format": "\uf4bc {usage}%"
+    },
+
+    "custom/logo": {
+        "format": "\udb82\udcc7",
+        "on-click": "rofi -show drun",
+    },
+
+    "bluetooth": {
+        "format": "\udb80\udcaf",
+        "on-click": "adw-bluetooth"
+    },
+
+    "clock": {
+        "format": "{:%a %d.%m. %H:%M}"
+    },
+
+    "network": {
+        "interval": 5,
+        "format-wifi": "\udb81\udda9",
+        "format-ethernet": "\udb80\ude00",
+        "format-disconnected": "\udb81\uddaa",
+        "tooltip-format": "{ifname}: {ipaddr}/{cidr} (gw {gwaddr})",
+        "tooltip-format-wifi": "SSID: {essid}\nSignal: {signalStrength}%\nFreq: {frequency} MHz\nIP: {ipaddr}/{cidr}",
+        "on-click": "nm-wifi-gui"
+    }
+}

@@ -1,0 +1,22 @@
+/* Everforest Dark Hard - the same colours as CSS variables (GTK 4 / libadwaita) */
+:root {
+  --bg:          #272e33;
+  --bg_alt:      #1e2326;
+  --bg_deep:     #1e2326;
+  --surface:     #374145;
+  --surface_hi:  #414b50;
+  --surface_max: #4f5b58;
+  --muted:       #7a8478;
+  --fg_dim:      #9da9a0;
+  --fg:          #d3c6aa;
+  --accent:      #a7c080;
+  --accent_dark: #54614e;
+  --red:         #e67e80;
+  --orange:      #e69875;
+  --yellow:      #dbbc7f;
+  --green:       #a7c080;
+  --cyan:        #83c092;
+  --blue:        #7fbbb3;
+  --purple:      #d699b6;
+  --pink:        #d699b6;
+}

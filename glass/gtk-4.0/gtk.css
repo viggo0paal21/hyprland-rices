@@ -1,0 +1,55 @@
+@import url("colors.css");
+
+
+:root {
+   --window-bg-color: rgba(0, 0, 0, 0.6);
+   --sidebar-bg-color: transparent;
+   --sidebar-backdrop-color: transparent;
+   --view-bg-color: rgba(0, 0, 0, 0.6);
+   --view-backdrop-color: rgba(0, 0, 0, 0.6);
+   --headerbar-bg-color: transparent;
+   --headerbar-backdrop-color: transparent;
+   --popover-bg-color: rgba(0, 0, 0, 0.6);
+   
+   /*matugen text*/
+   --window-fg-color: var(--wp-text);
+   --view-fg-color: var(--wp-text);
+   --headerbar-fg-color: var(--wp-text);
+   --sidebar-fg-color: var(--wp-text);
+   --secondary-sidebar-fg-color: var(--wp-text);
+   --card-fg-color: var(--wp-text);
+   --popover-fg-color: var(--wp-text);
+   --dialog-fg-color: var(--wp-text);
+   --active-toggle-fg-color: var(--wp-text);
+   --overview-fg-color: var(--wp-text);
+   
+   /*matugen accent*/
+   --accent-bg-color: var(--wp-accent);
+   --accent-fg-color: #000000;
+}
+
+window.background > * {
+    --view-bg-color: transparent;
+}
+
+window.background .view { background: none; }
+
+notebook > header { background-color: transparent; }
+
+
+
+/* menus and tooltips */
+popover > contents,
+popover > arrow {
+    border: 2px solid var(--wp-border);
+    box-shadow: none;
+}
+
+tooltip.background {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 2px solid var(--wp-border);
+    color: var(--wp-text);
+}
+
+/* adw-bluetooth paints this again, so it would not be transparent */
+toolbarview { background: transparent; }

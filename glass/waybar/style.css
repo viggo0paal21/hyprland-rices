@@ -1,0 +1,139 @@
+@import "colors.css";
+
+* {
+    font-family: sans-serif;
+    border-radius: 20px;
+}
+
+window#waybar {
+    background-color: transparent;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 2px solid @border;
+}
+
+#custom-logo {
+    color: @text;
+    font-size: 19px;
+}
+
+/* workspaces: only dots */
+#workspaces button {
+    color: @grey;
+    background: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+    transition: none;
+    min-height: 0;
+    min-width: 0;
+    padding: 0 5px;
+}
+
+#workspaces button.active {
+    color: @text;
+}
+
+#workspaces button:hover {
+    background: transparent;
+    color: @text;
+}
+
+#pulseaudio-slider {
+    margin: 0 8px 0 0;
+    padding: 0;
+    min-height: 0;
+}
+
+#pulseaudio-slider trough {
+    min-width: 150px;
+    min-height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#pulseaudio-slider highlight {
+    min-height: 4px;
+    border-radius: 2px;
+    background-color: @text;
+}
+
+#pulseaudio-slider slider {
+    min-width: 0;
+    min-height: 0;
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+#window,
+#pulseaudio,
+#clock,
+#memory,
+#cpu,
+#network,
+#bluetooth {
+    color: @text;
+}
+
+/* item padding */
+#window,
+#pulseaudio,
+#clock,
+#memory,
+#custom-logo,
+#tray,
+#cpu,
+#network,
+#bluetooth {
+    padding: 0 10px;
+}
+
+tooltip {
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid @border;
+    border-radius: 15px;
+    box-shadow: none;
+}
+
+tooltip label {
+    color: @text;
+}
+
+menu {
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid @border;
+    border-radius: 15px;
+    box-shadow: none;
+    padding: 6px;
+}
+
+menuitem {
+    color: @text;
+    padding: 4px 10px;
+    border-radius: 15px;
+}
+
+menuitem:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+}
+
+#clock, #memory, #cpu, #pulseaudio {
+    font-feature-settings: "tnum";
+}
+
+#memory, #cpu, #pulseaudio, #network, #bluetooth {
+    padding-top: 2px;
+}
+
+#bluetooth {
+    font-size: 17px;
+    padding: 2px 14px 0 6px;
+}

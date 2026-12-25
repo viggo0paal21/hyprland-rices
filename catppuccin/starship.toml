@@ -1,0 +1,177 @@
+# Starship prompt: two lines with frame lines, Catppuccin Mocha pills (blue)
+palette = "catppuccin-mocha"
+
+format = """
+[╭─](fg:muted)$os$directory
+[╰─ ](fg:muted)"""
+
+# Catppuccin Mocha - same names as in ~/.config/themes (each theme gets its own [palettes.<name>] block)
+[palettes.catppuccin-mocha]
+bg          = "#1e1e2e"
+bg_alt      = "#181825"
+bg_deep     = "#11111b"
+surface     = "#313244"
+surface_hi  = "#45475a"
+surface_max = "#585b70"
+muted       = "#6c7086"
+fg_dim      = "#b2bacf"
+fg          = "#d6dcea"
+accent      = "#b4befe"
+accent_dark = "#4a5084"
+red         = "#f38ba8"
+orange      = "#fab387"
+yellow      = "#f9e2af"
+green       = "#a6e3a1"
+cyan        = "#94e2d5"
+blue        = "#89b4fa"
+purple      = "#cba6f7"
+pink        = "#f5c2e7"
+
+
+# Plattenbau (made from the wallpaper)
+[palettes.plattenbau]
+bg          = "#15162b"
+bg_alt      = "#0f0f21"
+bg_deep     = "#0a0918"
+surface     = "#303250"
+surface_hi  = "#404566"
+surface_max = "#585d83"
+muted       = "#767a9e"
+fg_dim      = "#cdb5ac"
+fg          = "#e9d9cf"
+accent      = "#8ea0fc"
+accent_dark = "#414a94"
+red         = "#f36d77"
+orange      = "#f4a16d"
+yellow      = "#f4cb75"
+green       = "#79d68f"
+cyan        = "#62d5e1"
+blue        = "#75bbf6"
+purple      = "#c49cf1"
+pink        = "#eb9fca"
+
+
+# Tokyo Night
+[palettes.tokyo-night]
+bg          = "#1a1b26"
+bg_alt      = "#16161e"
+bg_deep     = "#0c0e14"
+surface     = "#292e42"
+surface_hi  = "#3b4261"
+surface_max = "#545c7e"
+muted       = "#565f89"
+fg_dim      = "#a9b1d6"
+fg          = "#c0caf5"
+accent      = "#7aa2f7"
+accent_dark = "#394b70"
+red         = "#f7768e"
+orange      = "#ff9e64"
+yellow      = "#e0af68"
+green       = "#9ece6a"
+cyan        = "#7dcfff"
+blue        = "#7aa2f7"
+purple      = "#bb9af7"
+pink        = "#ff007c"
+
+
+
+# Dracula
+[palettes.dracula]
+bg          = "#282a36"
+bg_alt      = "#21222c"
+bg_deep     = "#191a21"
+surface     = "#343746"
+surface_hi  = "#44475a"
+surface_max = "#6272a4"
+muted       = "#6272a4"
+fg_dim      = "#bfbfd0"
+fg          = "#f8f8f2"
+accent      = "#bd93f9"
+accent_dark = "#6272a4"
+red         = "#ff5555"
+orange      = "#ffb86c"
+yellow      = "#f1fa8c"
+green       = "#50fa7b"
+cyan        = "#8be9fd"
+blue        = "#8be9fd"
+purple      = "#bd93f9"
+pink        = "#ff79c6"
+
+
+# Everforest Dark Hard
+[palettes.everforest]
+bg          = "#272e33"
+bg_alt      = "#1e2326"
+bg_deep     = "#1e2326"
+surface     = "#374145"
+surface_hi  = "#414b50"
+surface_max = "#4f5b58"
+muted       = "#7a8478"
+fg_dim      = "#9da9a0"
+fg          = "#d3c6aa"
+accent      = "#a7c080"
+accent_dark = "#54614e"
+red         = "#e67e80"
+orange      = "#e69875"
+yellow      = "#dbbc7f"
+green       = "#a7c080"
+cyan        = "#83c092"
+blue        = "#7fbbb3"
+purple      = "#d699b6"
+pink        = "#d699b6"
+
+
+
+# Moonfly
+[palettes.moonfly]
+bg          = "#080808"
+bg_alt      = "#121212"
+bg_deep     = "#080808"
+surface     = "#2e2e2e"
+surface_hi  = "#3a3a3a"
+surface_max = "#4e4e4e"
+muted       = "#808080"
+fg_dim      = "#b2b2b2"
+fg          = "#c6c6c6"
+accent      = "#cf87e8"
+accent_dark = "#4e3456"
+red         = "#ff5d5d"
+orange      = "#de935f"
+yellow      = "#e3c78a"
+green       = "#8cc85f"
+cyan        = "#79dac8"
+blue        = "#80a0ff"
+purple      = "#ae81ff"
+pink        = "#ff5189"
+
+
+
+# left pill, first half: Arch logo
+[os]
+disabled = false
+format = "[\ue0b6](fg:accent)[ $symbol  ](fg:bg_deep bg:accent)"
+
+[os.symbols]
+Arch = "\uf303"
+
+# left pill, second half: home icon and path
+[directory]
+style = "fg:fg bg:accent_dark"
+read_only = " \uf023"
+read_only_style = "fg:fg bg:accent_dark"
+home_symbol = "\uf015 ~"
+truncation_length = 3
+format = "[ $path]($style)[$read_only]($read_only_style)[ ]($style)[\ue0b4](fg:accent_dark)"
+
+# empty space between the left pill and the right pill
+[fill]
+symbol = " "
+
+# right pill: check mark after a working command, cross + error code after a failed one
+[status]
+disabled = false
+success_symbol = "\uf00c"
+symbol = "\uf00d $status"
+success_style = "fg:blue bg:surface"
+failure_style = "fg:red bg:surface"
+format = "[\ue0b6](fg:surface)[ $symbol ]($style)[\ue0b4](fg:surface)"

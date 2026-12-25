@@ -1,0 +1,22 @@
+-- Plattenbau - colours for Hyprland (rgb(...) is Hyprland's colour format)
+return {
+	bg          = "rgb(15162b)",
+	bg_alt      = "rgb(0f0f21)",
+	bg_deep     = "rgb(0a0918)",
+	surface     = "rgb(303250)",
+	surface_hi  = "rgb(404566)",
+	surface_max = "rgb(585d83)",
+	muted       = "rgb(767a9e)",
+	fg_dim      = "rgb(b2bacf)",
+	fg          = "rgb(d6dcea)",
+	accent      = "rgb(8ea0fc)",
+	accent_dark = "rgb(414a94)",
+	red         = "rgb(f36d77)",
+	orange      = "rgb(f4a16d)",
+	yellow      = "rgb(f4cb75)",
+	green       = "rgb(79d68f)",
+	cyan        = "rgb(62d5e1)",
+	blue        = "rgb(75bbf6)",
+	purple      = "rgb(c49cf1)",
+	pink        = "rgb(eb9fca)",
+}

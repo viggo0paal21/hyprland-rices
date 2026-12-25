@@ -1,0 +1,20 @@
+/* Plattenbau - colours for all GTK CSS apps (Waybar, GTK 3, GTK 4, swaync) */
+@define-color bg          #15162b;
+@define-color bg_alt      #0f0f21;
+@define-color bg_deep     #0a0918;
+@define-color surface     #303250;
+@define-color surface_hi  #404566;
+@define-color surface_max #585d83;
+@define-color muted       #767a9e;
+@define-color fg_dim      #b2bacf;
+@define-color fg          #d6dcea;
+@define-color accent      #8ea0fc;
+@define-color accent_dark #414a94;
+@define-color red         #f36d77;
+@define-color orange      #f4a16d;
+@define-color yellow      #f4cb75;
+@define-color green       #79d68f;
+@define-color cyan        #62d5e1;
+@define-color blue        #75bbf6;
+@define-color purple      #c49cf1;
+@define-color pink        #eb9fca;

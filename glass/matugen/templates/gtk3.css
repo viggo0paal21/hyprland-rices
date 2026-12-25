@@ -1,0 +1,3 @@
+@define-color wp_border {{colors.secondary_container.default.hex}};
+@define-color wp_text {{colors.on_surface.default.hex}};
+@define-color wp_accent {{colors.primary.default.hex}};

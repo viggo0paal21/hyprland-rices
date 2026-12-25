@@ -1,0 +1,22 @@
+@import url("colors.css");
+
+* { font-family: sans-serif; }
+
+
+/* only my changes, swaync loads its default theme by itself */
+:root {
+  --cc-bg: rgba(0, 0, 0, 0.6);                  /* the panel */
+  --noti-bg: 0, 0, 0;                           /* notifications: color */
+  --noti-bg-alpha: 0.6;                         /* notifications: opacity */
+  --noti-bg-hover: rgba(255, 255, 255, 0.05);
+  --noti-bg-focus: rgba(255, 255, 255, 0.1);
+  --border: 2px solid var(--wp-border);
+  --border-radius: 15px;
+  --text-color: var(--wp-text);
+  --notification-shadow: none;                  /* also draws a thin line */
+}
+
+.notification-row:focus { border-radius: var(--border-radius); }
+
+/* keeps the text away from the round corners */
+.notification-content { padding: 4px 8px; }

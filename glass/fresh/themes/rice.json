@@ -1,0 +1,34 @@
+{
+  "name": "rice",
+  "extends": "builtin://flat",
+  "editor": {
+    "bg": "Default",
+    "fg": "Default",
+    "line_number_bg": "Default",
+    "current_line_number_fg": "Default",
+    "current_line_bg": "Default",
+    "after_eof_bg": "Default"
+  },
+  "ui": {
+    "menu_bg": "Default",
+    "menu_fg": "Gray",
+    "tab_active_fg": "Default",
+    "tab_active_bg": "Default",
+    "tab_inactive_fg": "DarkGray",
+    "tab_inactive_bg": "Default",
+    "tab_separator_bg": "Default",
+    "status_bar_fg": "Gray",
+    "status_bar_bg": "Default",
+    "status_separator_fg": "#464651",
+    "status_separator_bg": "Default",
+    "status_palette_fg": "DarkGray",
+    "status_palette_bg": "Default",
+    "status_lsp_actionable_fg": "DarkGray",
+    "status_lsp_actionable_bg": "Default",
+    "status_warning_indicator_fg": "#cc954c",
+    "status_warning_indicator_bg": "Default"
+  },
+  "syntax": {
+    "comment": "DarkGray"
+  }
+}

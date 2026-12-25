@@ -1,0 +1,22 @@
+/* Moonfly - colours for rofi (rofi names may not contain "_", so "-" is used) */
+* {
+    bg:          #080808;
+    bg-alt:      #121212;
+    bg-deep:     #080808;
+    surface:     #2e2e2e;
+    surface-hi:  #3a3a3a;
+    surface-max: #4e4e4e;
+    muted:       #808080;
+    fg-dim:      #b2b2b2;
+    fg:          #c6c6c6;
+    accent:      #cf87e8;
+    accent-dark: #4e3456;
+    red:         #ff5d5d;
+    orange:      #de935f;
+    yellow:      #e3c78a;
+    green:       #8cc85f;
+    cyan:        #79dac8;
+    blue:        #80a0ff;
+    purple:      #ae81ff;
+    pink:        #ff5189;
+}

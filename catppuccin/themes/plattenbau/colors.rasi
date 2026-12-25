@@ -1,0 +1,22 @@
+/* Plattenbau - colours for rofi (rofi names may not contain "_", so "-" is used) */
+* {
+    bg:          #15162b;
+    bg-alt:      #0f0f21;
+    bg-deep:     #0a0918;
+    surface:     #303250;
+    surface-hi:  #404566;
+    surface-max: #585d83;
+    muted:       #767a9e;
+    fg-dim:      #b2bacf;
+    fg:          #d6dcea;
+    accent:      #8ea0fc;
+    accent-dark: #414a94;
+    red:         #f36d77;
+    orange:      #f4a16d;
+    yellow:      #f4cb75;
+    green:       #79d68f;
+    cyan:        #62d5e1;
+    blue:        #75bbf6;
+    purple:      #c49cf1;
+    pink:        #eb9fca;
+}

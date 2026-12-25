@@ -1,0 +1,22 @@
+-- Catppuccin Mocha - colours for Hyprland (rgb(...) is Hyprland's colour format)
+return {
+	bg          = "rgb(1e1e2e)",
+	bg_alt      = "rgb(181825)",
+	bg_deep     = "rgb(11111b)",
+	surface     = "rgb(313244)",
+	surface_hi  = "rgb(45475a)",
+	surface_max = "rgb(585b70)",
+	muted       = "rgb(6c7086)",
+	fg_dim      = "rgb(a6adc8)",
+	fg          = "rgb(cdd6f4)",
+	accent      = "rgb(b4befe)",
+	accent_dark = "rgb(4a5084)",
+	red         = "rgb(f38ba8)",
+	orange      = "rgb(fab387)",
+	yellow      = "rgb(f9e2af)",
+	green       = "rgb(a6e3a1)",
+	cyan        = "rgb(94e2d5)",
+	blue        = "rgb(89b4fa)",
+	purple      = "rgb(cba6f7)",
+	pink        = "rgb(f5c2e7)",
+}

@@ -1,0 +1,12 @@
+# desktop
+hyprland waybar rofi swaync kitty awww waypaper matugen
+# terminal
+zsh starship fastfetch fresh-editor-bin
+# fonts
+fontconfig inter-font ttf-jetbrains-mono-nerd ttf-twemoji
+# GTK and Qt
+adw-gtk-theme nautilus breeze-cursors qt6ct
+# windows behind the Waybar icons
+adw-bluetooth nm-wifi-gui
+# Steam themes (for apps/)
+millennium

@@ -1,0 +1,80 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    font: "Inter, JetBrainsMono Nerd Font Propo 12";
+}
+
+@import "~/.config/themes/current/colors.rasi"
+
+* {
+
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 500px;
+    background-color: @bg;
+    border: 3px;
+    border-color: @surface;
+    border-radius: 15px;
+}
+
+
+
+listbox {
+    padding: 20px;
+    spacing: 15px;
+    children: [ "inputbar", "listview" ];
+}
+
+inputbar {
+    padding: 10px;
+    background-color: @surface;
+    children: ["entry" ];
+    border-radius: 15px;
+}
+
+entry {
+    placeholder: "Search 󰣇";
+    text-color: @fg;
+    placeholder-color: @muted;
+    cursor-color: @accent;
+}
+
+listview {
+    lines: 8;
+    spacing: 5px;
+    border: 0;
+}
+
+element {
+    padding: 8px;
+    spacing: 10px;
+    border-radius: 10px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @accent;
+    text-color: @bg-deep;
+}
+
+element-icon {
+    size: 24px;
+}
+
+element-text {
+    text-color: inherit;
+}
+
+scrollbar {
+    handle-color: @accent;
+    background-color: transparent;
+    handle-width: 4px;
+}

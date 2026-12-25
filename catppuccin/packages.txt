@@ -1,0 +1,12 @@
+# Hyprland and the desktop
+hyprland waybar rofi swaync swayosd kitty awww waypaper cliphist libnotify
+# terminal
+zsh starship fastfetch btop cava neovim fzf ripgrep fd lazygit tree-sitter-cli
+# fonts
+fontconfig inter-font ttf-jetbrains-mono-nerd noto-fonts
+# GTK
+adw-gtk-theme adwaita-icon-theme nautilus xcursor-simp1e-catpuccin-mocha
+# windows behind the Waybar icons
+adw-bluetooth nm-wifi-gui
+# Steam themes (for apps/catppuccin-apps.sh)
+millennium

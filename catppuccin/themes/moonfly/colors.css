@@ -1,0 +1,20 @@
+/* Moonfly - colours for all GTK CSS apps (Waybar, GTK 3, GTK 4, swaync) */
+@define-color bg          #080808;
+@define-color bg_alt      #121212;
+@define-color bg_deep     #080808;
+@define-color surface     #2e2e2e;
+@define-color surface_hi  #3a3a3a;
+@define-color surface_max #4e4e4e;
+@define-color muted       #808080;
+@define-color fg_dim      #b2b2b2;
+@define-color fg          #c6c6c6;
+@define-color accent      #cf87e8;
+@define-color accent_dark #4e3456;
+@define-color red         #ff5d5d;
+@define-color orange      #de935f;
+@define-color yellow      #e3c78a;
+@define-color green       #8cc85f;
+@define-color cyan        #79dac8;
+@define-color blue        #80a0ff;
+@define-color purple      #ae81ff;
+@define-color pink        #ff5189;

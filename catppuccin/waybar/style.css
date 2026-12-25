@@ -1,0 +1,142 @@
+@import "../themes/current/colors.css";
+
+* {
+
+    font-family: "Inter", "JetBrainsMono Nerd Font Propo";
+    font-feature-settings: "tnum";
+    border-radius: 15;
+}
+
+window#waybar {
+    background-color: transparent;
+}
+
+window#waybar > box {
+    background-color: transparent;
+    border-radius: 15px;
+    border: 0px solid @surface;
+}
+
+.modules-right {
+    margin-right: 0px;
+    background-color: @bg;
+    border: 3px solid @surface;
+}
+
+.modules-center {
+    background-color: @bg;
+    border: 3px solid @surface;
+  }
+
+.modules-left {
+    margin-left: 0px;
+    background-color: @bg;
+    border: 3px solid @surface;
+}
+
+
+
+
+
+#custom-logo {
+    color: @fg;
+    font-size: 19px;
+}
+
+#workspaces button {
+    color: @surface_max;
+    background: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+    transition: none;
+}
+#workspaces button.active {
+    color: @accent;
+}
+
+#workspaces button:hover {
+    background: alpha(@purple, 0.15);
+    background-image: none;
+    box-shadow: none;
+    border: none;
+    color: @fg;
+}
+
+#window {
+    color: @fg;
+}
+
+#pulseaudio {
+    color: @fg;
+}
+
+#clock {
+    color: @fg;
+}
+
+#memory {
+    color: @fg;
+}
+
+#cpu {
+    color: @fg;
+}
+
+#network {
+    color: @fg;
+}
+
+#bluetooth {
+    color: @fg;
+}
+
+
+
+
+
+
+
+
+/* item padding */
+#workspaces button,
+#window,
+#pulseaudio,
+#clock,
+#memory,
+#custom-logo,
+#tray,
+#cpu,
+#network,
+#bluetooth {
+    padding: 0 10px;
+}
+
+
+tooltip {
+    background: @bg;
+    border: 3px solid @surface;
+    border-radius: 15px; 
+}
+
+tooltip label {
+    color: @fg;
+}
+
+menu {
+    background: @bg;
+    border: 3px solid @surface_hi;
+    padding: 4px 0;
+}
+
+menuitem {
+    color: @fg;
+    padding: 4px 10px;
+}
+
+menuitem:hover {
+    background: @surface;
+}
+

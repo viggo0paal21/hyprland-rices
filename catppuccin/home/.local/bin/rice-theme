@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# rice-theme: switch the colours of the whole rice
+#   rice-theme          -> pick a theme in rofi
+#   rice-theme <name>   -> switch directly (name = folder in ~/.config/themes)
+set -euo pipefail
+
+THEMES="$HOME/.config/themes"
+now=$(basename "$(readlink "$THEMES/current")")
+
+if [ $# -ge 1 ]; then
+    theme=$1
+else
+    # every folder in ~/.config/themes is a theme ("current" is a link, so it is skipped)
+    theme=$(find "$THEMES" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort |
+        rofi -dmenu -i -theme-str "entry { placeholder: \"Theme (now: $now)\"; }") || exit 0
+fi
+
+if [ ! -d "$THEMES/$theme" ]; then
+    notify-send "rice-theme" "There is no theme called '$theme'"
+    exit 1
+fi
+
+# 1. point the signpost at the new theme
+ln -sfn "$theme" "$THEMES/current"
+
+# 2. starship cannot include files, so switch its palette line
+sed -i "s/^palette = .*/palette = \"$theme\"/" "$HOME/.config/starship.toml"
+
+# 3. tell the running programs to load the new colours
+hyprctl reload >/dev/null              # window borders (rice.lua)
+pkill -USR2 -x waybar || true          # Waybar reloads its style
+swaync-client -rs >/dev/null || true   # notification centre reloads its CSS
+pkill -USR1 -x kitty || true           # every open kitty reloads its config
+pkill -USR1 -x cava || true            # cava reloads its config
+# 4. the apps (Discord, Steam, TIDAL, ZapZap, Zen) get the new colours too; they show them after their next start
+"$HOME/.local/bin/app-themes" >/dev/null 2>&1 || true
+notify-send "rice-theme" "Theme: $theme"

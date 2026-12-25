@@ -1,0 +1,20 @@
+/* Catppuccin Mocha - colours for all GTK CSS apps (Waybar, GTK 3, GTK 4, swaync) */
+@define-color bg          #1e1e2e;
+@define-color bg_alt      #181825;
+@define-color bg_deep     #11111b;
+@define-color surface     #313244;
+@define-color surface_hi  #45475a;
+@define-color surface_max #585b70;
+@define-color muted       #6c7086;
+@define-color fg_dim      #a6adc8;
+@define-color fg          #cdd6f4;
+@define-color accent      #b4befe;
+@define-color accent_dark #4a5084;
+@define-color red         #f38ba8;
+@define-color orange      #fab387;
+@define-color yellow      #f9e2af;
+@define-color green       #a6e3a1;
+@define-color cyan        #94e2d5;
+@define-color blue        #89b4fa;
+@define-color purple      #cba6f7;
+@define-color pink        #f5c2e7;

@@ -1,0 +1,20 @@
+/* Dracula - colours for all GTK CSS apps (Waybar, GTK 3, GTK 4, swaync) */
+@define-color bg          #282a36;
+@define-color bg_alt      #21222c;
+@define-color bg_deep     #191a21;
+@define-color surface     #343746;
+@define-color surface_hi  #44475a;
+@define-color surface_max #6272a4;
+@define-color muted       #6272a4;
+@define-color fg_dim      #bfbfd0;
+@define-color fg          #f8f8f2;
+@define-color accent      #bd93f9;
+@define-color accent_dark #6272a4;
+@define-color red         #ff5555;
+@define-color orange      #ffb86c;
+@define-color yellow      #f1fa8c;
+@define-color green       #50fa7b;
+@define-color cyan        #8be9fd;
+@define-color blue        #8be9fd;
+@define-color purple      #bd93f9;
+@define-color pink        #ff79c6;

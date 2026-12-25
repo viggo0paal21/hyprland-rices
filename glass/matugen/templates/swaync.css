@@ -1,0 +1,4 @@
+:root {
+    --wp-border: {{colors.secondary_container.default.hex}};
+    --wp-text: {{colors.on_surface.default.hex}};
+}
